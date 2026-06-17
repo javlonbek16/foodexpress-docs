@@ -1,0 +1,6 @@
+# Hujjat repo — generatsiya qilingan fayllar
+.DS_Store
+*.tmp
+node_modules/
+.vitepress/dist/
+.vitepress/cache/
